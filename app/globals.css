@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    @apply bg-gradient-to-br from-surface-light to-premium-indigo-50 dark:from-surface-dark dark:to-premium-indigo-950 font-sans;
+    @apply transition-all duration-500 ease-in-out;
+    @apply min-h-screen;
+    background-attachment: fixed;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .glass-morphism {
+    @apply backdrop-blur-xl bg-white/10 dark:bg-white/5 border border-white/20 dark:border-white/10;
+  }
+  
+  .premium-shadow {
+    box-shadow: 
+      0 10px 25px -5px rgba(0, 0, 0, 0.1),
+      0 10px 10px -5px rgba(0, 0, 0, 0.04),
+      0 0 0 1px rgba(255, 255, 255, 0.05);
+  }
+  
+  .premium-shadow-lg {
+    box-shadow: 
+      0 20px 40px -10px rgba(0, 0, 0, 0.15),
+      0 10px 20px -5px rgba(0, 0, 0, 0.1),
+      0 0 0 1px rgba(255, 255, 255, 0.05);
+  }
+  
+  .gradient-text {
+    @apply bg-premium-gradient bg-clip-text text-transparent;
+  }
+  
+  .gradient-text-dark {
+    @apply bg-premium-gradient-dark bg-clip-text text-transparent;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-premium-gradient hover:shadow-glow text-white font-semibold py-3 px-6 rounded-xl;
+    @apply transition-all duration-300 ease-out;
+    @apply hover:scale-105 active:scale-95;
+    @apply premium-shadow;
+  }
+  
+  .btn-secondary {
+    @apply glass-morphism hover:bg-white/20 dark:hover:bg-white/10 text-premium-indigo-800 dark:text-white;
+    @apply font-medium py-3 px-6 rounded-xl;
+    @apply transition-all duration-300 ease-out;
+    @apply hover:scale-105 active:scale-95;
+  }
+  
+  .btn-outline {
+    @apply border-2 border-premium-indigo-500 hover:bg-premium-indigo-500 text-premium-indigo-700 hover:text-white;
+    @apply font-semibold py-3 px-6 rounded-xl;
+    @apply transition-all duration-300 ease-out;
+    @apply hover:scale-105 active:scale-95;
+  }
+  
+  .card {
+    @apply bg-white/80 dark:bg-premium-indigo-950/50 backdrop-blur-sm;
+    @apply rounded-2xl p-8 border border-white/20 dark:border-white/10;
+    @apply premium-shadow;
+    @apply transition-all duration-300 ease-out;
+    @apply hover:premium-shadow-lg hover:-translate-y-1;
+  }
+  
+  .card-interactive {
+    @apply card cursor-pointer;
+    @apply hover:scale-[1.02] hover:shadow-glow;
+    @apply active:scale-[0.98];
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-white/30 dark:border-white/20;
+    @apply rounded-xl bg-white/50 dark:bg-premium-indigo-900/50;
+    @apply backdrop-blur-sm;
+    @apply focus:outline-none focus:ring-2 focus:ring-premium-purple-500 focus:border-transparent;
+    @apply dark:text-white placeholder:text-gray-500 dark:placeholder:text-gray-400;
+    @apply transition-all duration-300;
+  }
+  
+  .nav-link {
+    @apply text-gray-600 dark:text-gray-300 hover:text-premium-indigo-600 dark:hover:text-premium-cyan-400;
+    @apply font-medium transition-all duration-300 ease-out;
+    @apply relative;
+  }
+  
+  .nav-link::after {
+    @apply content-[''] absolute -bottom-1 left-0 w-0 h-0.5 bg-premium-gradient;
+    @apply transition-all duration-300;
+  }
+  
+  .nav-link:hover::after {
+    @apply w-full;
+  }
+  
+  .stat-card {
+    @apply card-interactive text-center;
+    @apply hover:bg-gradient-to-br hover:from-white/90 hover:to-premium-indigo-50/50;
+    @apply dark:hover:from-premium-indigo-900/70 dark:hover:to-premium-purple-900/50;
+  }
+  
+  .progress-ring {
+    @apply transition-all duration-500 ease-out;
+  }
+  
+  .gradient-border {
+    position: relative;
+    border-radius: 1rem;
+  }
+  
+  .gradient-border::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    padding: 2px;
+    background: linear-gradient(135deg, #6366f1, #a855f7, #06b6d4);
+    border-radius: inherit;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: xor;
+  }
+  
+  .gradient-border > * {
+    @apply relative z-10;
+  }
+}
+
+/* Dark mode styles */
+.dark {
+  color-scheme: dark;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 dark:bg-premium-indigo-900;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-premium-indigo-400 dark:bg-premium-purple-500 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-premium-indigo-500 dark:bg-premium-purple-400;
+}

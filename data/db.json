@@ -1,0 +1,134 @@
+{
+  "users": [
+    {
+      "id": "user_1",
+      "username": "gabrielScarpati",
+      "email": "gabrielbrsc15@gmail.com",
+      "password": "password123",
+      "createdAt": "2025-01-01T00:00:00Z"
+    },
+    {
+      "id": "user_1762299811647_n03rkho9o",
+      "username": "testwriter",
+      "email": "test@example.com",
+      "password": "testpass123",
+      "createdAt": "2025-11-04T23:43:31.647Z"
+    },
+    {
+      "id": "user_1762300556403_vrk6om3ru",
+      "username": "testuser",
+      "email": "test@test.com",
+      "password": "password123",
+      "createdAt": "2025-11-04T23:55:56.403Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_1",
+      "userId": "user_1",
+      "title": "My First Novel",
+      "description": "A thrilling adventure story",
+      "trackingMethod": "words",
+      "targetValue": 50000,
+      "currentValue": 12500,
+      "createdAt": "2025-01-15T00:00:00Z",
+      "updatedAt": "2025-11-05T00:00:00Z"
+    },
+    {
+      "id": "proj_2",
+      "userId": "user_1",
+      "title": "Poetry Collection",
+      "description": "A collection of modern poetry",
+      "trackingMethod": "pages",
+      "targetValue": 100,
+      "currentValue": 45,
+      "createdAt": "2025-02-01T00:00:00Z",
+      "updatedAt": "2025-11-05T00:00:00Z"
+    }
+  ],
+  "progressEntries": [
+    {
+      "id": "progress_1",
+      "projectId": "proj_1",
+      "value": 1200,
+      "date": "2025-11-01",
+      "notes": "Great writing session today!"
+    },
+    {
+      "id": "progress_2",
+      "projectId": "proj_1",
+      "value": 1500,
+      "date": "2025-11-02",
+      "notes": "Finished chapter 3"
+    },
+    {
+      "id": "progress_3",
+      "projectId": "proj_1",
+      "value": 800,
+      "date": "2025-11-03"
+    },
+    {
+      "id": "progress_4",
+      "projectId": "proj_2",
+      "value": 3,
+      "date": "2025-11-04",
+      "notes": "Three new poems completed"
+    }
+  ],
+  "targets": [
+    {
+      "id": "target_1",
+      "userId": "user_1",
+      "title": "NaNoWriMo 2025",
+      "description": "Complete 50,000 words in November",
+      "targetValue": 50000,
+      "currentValue": 12500,
+      "startDate": "2025-11-01",
+      "endDate": "2025-11-30",
+      "projectIds": [
+        "proj_1"
+      ],
+      "trackingMethod": "words",
+      "createdAt": "2025-10-15T00:00:00Z"
+    }
+  ],
+  "habits": [
+    {
+      "id": "habit_1",
+      "userId": "user_1",
+      "title": "Daily Writing",
+      "description": "Write at least 500 words every day",
+      "frequency": "daily",
+      "currentStreak": 12,
+      "longestStreak": 28,
+      "completedDates": [
+        "2025-10-25",
+        "2025-10-26",
+        "2025-10-27",
+        "2025-10-28",
+        "2025-10-29",
+        "2025-10-30",
+        "2025-10-31",
+        "2025-11-01",
+        "2025-11-02",
+        "2025-11-03",
+        "2025-11-04",
+        "2025-11-05"
+      ],
+      "createdAt": "2025-10-01T00:00:00Z"
+    }
+  ],
+  "leaderboards": [
+    {
+      "id": "board_1",
+      "ownerId": "user_1",
+      "title": "November Writing Challenge",
+      "description": "Who can write the most in November?",
+      "memberIds": [
+        "user_1"
+      ],
+      "trackingPeriod": "monthly",
+      "createdAt": "2025-11-01T00:00:00Z"
+    }
+  ]
+}

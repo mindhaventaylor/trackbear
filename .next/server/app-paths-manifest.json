@@ -1,0 +1,12 @@
+{
+  "/page": "app/page.js",
+  "/signup/page": "app/signup/page.js",
+  "/habits/page": "app/habits/page.js",
+  "/api/auth/me/route": "app/api/auth/me/route.js",
+  "/api/habits/route": "app/api/habits/route.js",
+  "/leaderboards/page": "app/leaderboards/page.js",
+  "/api/leaderboards/route": "app/api/leaderboards/route.js",
+  "/about/page": "app/about/page.js",
+  "/projects/page": "app/projects/page.js",
+  "/api/projects/route": "app/api/projects/route.js"
+}
